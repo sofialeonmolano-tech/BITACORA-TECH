@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sofía — Bitácora de IA & Startups</title>
+<meta name="description" content="Documentando en público mis experimentos con Inteligencia Artificial y mi camino construyendo startups: qué pruebo, qué funciona, qué aprendo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧪</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">◆</span>
+      <span class="brand-name">Sofía<span class="brand-dot">.</span></span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <a href="#dashboard" data-nav>Dashboard</a>
+      <a href="#bitacora" data-nav>Bitácora</a>
+      <a href="#eventos" data-nav>Eventos</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="editor-open btn btn-primary btn-dot btn-sm" id="editor-open" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        <span class="editor-open-label">Editar contenido</span>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar tema claro/oscuro">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+      </button>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Aprendiendo en público</p>
+      <h1>Documento mi camino probando <span class="accent">Inteligencia&nbsp;Artificial</span> y construyendo <span class="accent-pink">startups</span>.</h1>
+      <p class="hero-sub">Cada semana pruebo herramientas, corro experimentos y anoto lo que funciona (y lo que no). Este es el registro público de ese proceso: métricas, bitácora y lo que aprendo en eventos.</p>
+      <div class="hero-cta">
+        <a href="#dashboard" class="btn btn-primary btn-dot">Ver resultados</a>
+        <a href="#bitacora" class="btn btn-ghost">Leer la bitácora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DASHBOARD DE RESULTADOS -->
+  <section class="section" id="dashboard">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Métricas</p>
+        <h2>Dashboard de resultados</h2>
+        <p class="section-sub">Un resumen honesto de lo que voy probando: cuánto experimento, cuánto de eso funciona y en qué estoy invirtiendo el tiempo.</p>
+      </header>
+
+      <div class="stat-grid" id="stat-grid" aria-label="Métricas clave"></div>
+
+      <div class="chart-grid">
+        <article class="card chart-card">
+          <div class="chart-card-head">
+            <h3>Experimentos por mes</h3>
+            <p class="muted">Total de pruebas registradas, últimos 6 meses</p>
+          </div>
+          <div id="bar-chart" class="bar-chart" role="img" aria-label="Gráfico de barras de experimentos por mes"></div>
+        </article>
+
+        <article class="card chart-card">
+          <div class="chart-card-head">
+            <h3>Resultado de los experimentos</h3>
+            <p class="muted">Estado acumulado de todo lo probado</p>
+          </div>
+          <div id="status-bar" class="status-bar" role="img" aria-label="Barra de estado de experimentos"></div>
+          <ul class="legend" id="status-legend"></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BITACORA -->
+  <section class="section section-alt" id="bitacora">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Lo que hago</p>
+        <h2>Bitácora de detalles</h2>
+        <p class="section-sub">El paso a paso de cada experimento: qué herramienta probé, cómo la usé y qué resultado dio.</p>
+      </header>
+
+      <div class="filter-row" id="bitacora-filters" role="group" aria-label="Filtrar bitácora por categoría"></div>
+
+      <div class="feed" id="bitacora-feed"></div>
+    </div>
+  </section>
+
+  <!-- EVENTOS -->
+  <section class="section" id="eventos">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Charlas y talleres</p>
+        <h2>Eventos y aprendizajes</h2>
+        <p class="section-sub">Resumen de los puntos clave e insights de las conferencias, talleres y eventos a los que voy.</p>
+      </header>
+
+      <div class="event-grid" id="event-grid"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <span class="brand-name">Sofía<span class="brand-dot">.</span></span>
+      <p class="muted">Bitácora pública de aprendizaje en IA y startups.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#bitacora">Bitácora</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- EDITOR: panel privado para actualizar la bitácora y los eventos -->
+<div class="editor-overlay" id="editor-overlay" hidden></div>
+<aside class="editor-drawer" id="editor-drawer" aria-hidden="true" aria-label="Editor de contenido">
+  <div class="editor-head">
+    <div>
+      <h2>Editar contenido</h2>
+      <p class="editor-note">Se guarda en este navegador y el dashboard se recalcula solo.</p>
+    </div>
+    <button class="icon-btn" id="editor-close" type="button" aria-label="Cerrar editor">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <div class="editor-tabs" role="tablist">
+    <button class="editor-tab active" data-tab="posts" type="button" role="tab">Bitácora</button>
+    <button class="editor-tab" data-tab="events" type="button" role="tab">Eventos</button>
+    <button class="editor-tab" data-tab="data" type="button" role="tab">Datos</button>
+  </div>
+
+  <!-- Bitácora: lista + formulario -->
+  <div class="editor-panel" data-panel="posts">
+    <div data-view="list">
+      <button class="btn btn-primary btn-dot btn-sm editor-add" id="new-post-btn" type="button">+ Nuevo experimento</button>
+      <div class="editor-list" id="posts-list"></div>
+    </div>
+
+    <form data-view="form" id="post-form" hidden>
+      <input type="hidden" id="post-id">
+      <label class="field">
+        <span>Título</span>
+        <input type="text" id="post-title" required placeholder="Ej. Armé un agente en n8n para triage de leads">
+      </label>
+      <div class="field-row">
+        <label class="field">
+          <span>Fecha</span>
+          <input type="date" id="post-date" required>
+        </label>
+        <label class="field">
+          <span>Resultado</span>
+          <select id="post-result">
+            <option value="success">Funcionó</option>
+            <option value="fail">No funcionó</option>
+            <option value="progress">En curso</option>
+          </select>
+        </label>
+      </div>
+      <fieldset class="field field-checks">
+        <legend>Categoría</legend>
+        <label><input type="checkbox" name="post-tag" value="IA"> IA</label>
+        <label><input type="checkbox" name="post-tag" value="Startups"> Startups</label>
+        <label><input type="checkbox" name="post-tag" value="Herramientas"> Herramientas</label>
+      </fieldset>
+      <div class="field-row">
+        <label class="field">
+          <span>Herramienta probada</span>
+          <input type="text" id="post-tool" placeholder="Ej. n8n, GPT-5, Bubble...">
+        </label>
+        <label class="field">
+          <span>Horas invertidas</span>
+          <input type="number" id="post-hours" min="0" step="0.5" placeholder="Ej. 4">
+        </label>
+      </div>
+      <label class="field">
+        <span>Resumen corto</span>
+        <textarea id="post-excerpt" rows="2" required placeholder="Qué probaste y con qué objetivo"></textarea>
+      </label>
+      <label class="field">
+        <span>Paso a paso (una línea por paso)</span>
+        <textarea id="post-steps" rows="4" placeholder="Formulario conectado vía webhook a n8n&#10;Nodo de LLM clasifica el lead&#10;..."></textarea>
+      </label>
+      <div class="editor-form-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="post-cancel">Cancelar</button>
+        <button type="submit" class="btn btn-primary btn-sm">Guardar experimento</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Eventos: lista + formulario -->
+  <div class="editor-panel" data-panel="events" hidden>
+    <div data-view="list">
+      <button class="btn btn-primary btn-dot btn-sm editor-add" id="new-event-btn" type="button">+ Nuevo evento</button>
+      <div class="editor-list" id="events-list"></div>
+    </div>
+
+    <form data-view="form" id="event-form" hidden>
+      <input type="hidden" id="event-id">
+      <label class="field">
+        <span>Título</span>
+        <input type="text" id="event-title" required placeholder="Ej. Cómo construyen producto los equipos de IA">
+      </label>
+      <div class="field-row">
+        <label class="field">
+          <span>Tipo</span>
+          <select id="event-type">
+            <option value="Conferencia">Conferencia</option>
+            <option value="Taller">Taller</option>
+            <option value="Webinar">Webinar</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Fecha</span>
+          <input type="text" id="event-date" placeholder="Ej. Jul 2026">
+        </label>
+      </div>
+      <label class="field">
+        <span>Organizador / contexto</span>
+        <input type="text" id="event-org" placeholder="Ej. AI Builders Summit — charla de producto">
+      </label>
+      <label class="field">
+        <span>Insights clave (una línea por insight)</span>
+        <textarea id="event-insights" rows="4" placeholder="El equipo más rápido no es el que más prueba...&#10;..."></textarea>
+      </label>
+      <label class="field">
+        <span>Etiquetas (separadas por coma)</span>
+        <input type="text" id="event-tags" placeholder="Ej. IA, Producto">
+      </label>
+      <div class="editor-form-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="event-cancel">Cancelar</button>
+        <button type="submit" class="btn btn-primary btn-sm">Guardar evento</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Datos: exportar / importar / reset -->
+  <div class="editor-panel" data-panel="data" hidden>
+    <p class="editor-note">Tus datos viven solo en este navegador. Expórtalos para respaldarlos o para publicar tus cambios en el sitio en vivo.</p>
+    <div class="editor-data-actions">
+      <button class="btn btn-ghost btn-sm" id="export-data" type="button">Exportar JSON</button>
+      <label class="btn btn-ghost btn-sm" for="import-data">Importar JSON</label>
+      <input type="file" id="import-data" accept="application/json" hidden>
+      <button class="btn btn-ghost btn-sm" id="reset-data" type="button">Restablecer datos de ejemplo</button>
+    </div>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
